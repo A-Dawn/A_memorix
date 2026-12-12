@@ -1,6 +1,6 @@
 # A_Memorix 配置参考 (v2.0.0)
 
-本文档对应当前仓库代码（`__version__ = 2.0.0`、`SCHEMA_VERSION = 26`）。
+本文档适用于 A_Memorix 2.0.0，元数据表结构版本为 [31](core/storage/metadata_schema.py)。
 
 说明：
 
